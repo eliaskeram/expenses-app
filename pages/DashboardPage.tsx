@@ -59,7 +59,7 @@ const DashboardPage: React.FC<DashboardPageProps> = ({ transactions }) => {
   }, [transactions]);
 
   const { stackedData, allCategories } = useMemo(() => {
-    const groups: Record<string, any> = {};
+    const groups: Record<string, unknown> = {};
     const categories = new Set<string>();
 
     const expenses = transactions
