@@ -1,19 +1,29 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Expenses App
 
-# Run and deploy your AI Studio app
+A simple and intuitive application to track your daily expenses. This app allows you to visualize your spending habits with interactive charts and manage your expense records efficiently.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/drive/1HX8aI_3I-AQ9qNwwXYZKCQmpnvxrQLld
+*   **Add and View Expenses:** Easily add new expenses and view a list of all your past transactions.
+*   **Interactive Dashboard:** A visual dashboard with charts to analyze your expenses by category or over time.
+*   **Responsive Design:** The application is designed to work on both desktop and mobile devices.
+
+## Technologies Used
+
+*   **Frontend:** React, Vite, TypeScript
+*   **Styling:** Tailwind CSS
+*   **Charts:** Recharts
+*   **Icons:** Lucide React
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
+**Prerequisites:** Node.js
 
-
-1. Install dependencies:
-   `npm install`
-2. Run the app:
-   `npm run dev`
+1.  Install dependencies:
+    ```bash
+    npm install
+    ```
+2.  Run the app:
+    ```bash
+    npm run dev
+    ```
